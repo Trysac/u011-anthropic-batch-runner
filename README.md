@@ -1,7 +1,6 @@
 # anthropic-batch-runner
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-anthropic-batch-runner)](https://pypi.org/project/trysac-anthropic-batch-runner/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-anthropic-batch-runner)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u011-anthropic-batch-runner/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u011-anthropic-batch-runner/actions/workflows/ci.yml)
 
 Run jobs on the Anthropic Message Batches API with cached system prompts, per-item state in an atomic local file, output validation and requeue of retryable failures
@@ -16,10 +15,12 @@ official SDK has no per-item state or requeue.
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-anthropic-batch-runner
+pip install "git+https://github.com/Trysac/u011-anthropic-batch-runner"
 # or
-uv add trysac-anthropic-batch-runner
+uv add "git+https://github.com/Trysac/u011-anthropic-batch-runner"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
